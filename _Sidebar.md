@@ -1,1 +1,1 @@
-- [Home]
+- [Home](https://github.com/hwarang98/LOLog/wiki)
